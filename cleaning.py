@@ -1,6 +1,7 @@
 """Clean the raw USGS catalog and keep earthquakes only.
 
-Run after ``collection.py``:
+Run after the collection section of ``DSM1.ipynb`` (or after any raw catalog
+with the same columns is written to ``data/raw_earthquake_data.csv``):
 
     python cleaning.py
 
